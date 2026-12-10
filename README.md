@@ -11,6 +11,7 @@ Welcome to my data portfolio! Here, I document a summary of my projects and educ
 
 | Project Link | Completion Date | Area / Tools | Project Description |
 |---|---|---|---|
+| [Bellabeat – User Behavior & Smart Wearable Analytics](https://github.com/WESAMAAM/Bellabeat-User-Behavior-and-Smart-Wearable-Analytics) | Dec 2026 | Data Analysis, Business Analytics, Python, Pandas, Matplotlib, Seaborn, Jupyter Notebook, Looker Studio | Analyzed 9 Fitbit datasets covering 33 users to identify smart wearable usage patterns, activity trends, sleep, heart rate, and weight-tracking behaviors. Performed data preparation, exploratory data analysis (EDA), statistical analysis, and feature engagement analysis. Created visualizations and a Looker Studio dashboard, translating findings into actionable business insights and marketing recommendations for Bellabeat products. |
 | [🏙 Nashville Real Estate: From Raw Data to Executive Insights](https://github.com/WESAMAAM/Nashville-Real-Estate-From-Raw-Data-to-Executive-Insights) | Oct 2026 | Data Analysis, Real Estate Market Analysis, SQL, PostgreSQL, DBeaver, Tableau, Excel, Google Slides | Cleaned and normalized 56K+ housing sales records in PostgreSQL using SQL (CTEs, window functions, self-joins). Created new features and SQL views, then analyzed sale prices and market trends by year, property age, land use, and tax district. Built an interactive Tableau dashboard and an executive presentation with business recommendations, such as the best months to close deals and a list of 16 repeat buyers for outreach. |
 
 ***
