@@ -25,8 +25,8 @@ Education Journey Never Ends~
 | **Power BI for Data Analytics** | Sept 2026 | Power BI, Power Query, DAX, ETL, Data Modeling | Mastered end-to-end `BI` workflows including `ETL` data transformation in `Power Query`, `star-schema` `data modeling`, `DAX` measures, and `interactive dashboards`. |
 | **Intro to Cloud Computing** | Aug 2026 | AWS, Cloud Computing, Cloud Infrastructure | Acquired foundational knowledge of `cloud architecture`, core `AWS` services, `security`, and scalable `cloud infrastructure` solutions. |
 | **SQL for Data Analytics** | Aug 2026 | SQL, PostgreSQL | Mastered `SQL` querying for `data analysis` including `filtering`, `aggregations`, `GROUP BY`, `HAVING`, `JOINs`, and `CTEs` in `PostgreSQL`. |
-| **Data Scientist and AI Engineer at Microsoft - Virtual Work Experience** | Jul 2026 | | |
-| **Data Analyst at stc - Virtual Work Experience** | Jul 2026 | | |
+| **Microsoft Data Scientist and AI Engineer [VWE]** | Jul 2026 | | |
+| **STC Data Analyst [VWE]** | Jul 2026 | | |
 | **Excel for Data Analytics** | Jun 2026 | Excel, Power Query | Built practical `Excel` analytics proficiency covering `data cleaning`, `advanced formulas`, `lookups`, `pivot tables`, `Power Query`, and `data visualization`. |
 | **Cisco Data Analytics Essentials** | Jun 2026 | Excel, Power Query, Data Modeling, ETL | Acquired foundational `data analytics` skills covering `ETL` workflows, `data modeling`, and `statistical analysis` to generate `actionable insights`. |
 | **Misk Skills & Training** | Apr 2026 | Soft Skills, Professional Skills | Developed core workplace competencies in `effective communication`, `work ethics`, `time management`, and `data-driven decision-making`. |
