@@ -18,7 +18,7 @@ Welcome to my data portfolio! Here, I document a summary of my projects and educ
 # <a id="education-journey"></a> Education Journey
 Education Journey Never Ends~
 | Learning / Certification | Completion Date | Area / Tools | Description |
-| :--- | :--- | :--- | :--- |
+| --- | --- | --- | --- |
 | **Python for Data Analytics** | Nov 2026 | Python, Pandas, NumPy, Matplotlib, Seaborn, VS Code, Anaconda | Mastered `Python` fundamentals, `data manipulation`, `exploratory data analysis (EDA)`, and `statistical visualization` using `Pandas`, `NumPy`, `Matplotlib`, and `Seaborn`. |
 | **Google Data Analytics** | Nov 2026 | Data Analysis, SQL, Python, Tableau, Spreadsheets, Data Cleaning, Visualization | Built end-to-end `data analytics` proficiency covering `data cleaning`, `querying`, `statistical analysis`, `interactive dashboarding`, and `stakeholder reporting`. |
 | **Intermediate SQL for Data Analytics** | Oct 2026 | SQL, PostgreSQL, DBeaver, Google Colab | Mastered complex `SQL` querying including `window functions`, `multi-stage CTEs`, `percentiles`, `cohort retention`, `lifetime value (LTV)`, and `database views`. |
