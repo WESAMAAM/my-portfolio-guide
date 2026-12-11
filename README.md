@@ -1,7 +1,6 @@
 # 🗺 Wesam's Portfolio
 Welcome to my data portfolio! Here, I document a summary of my projects and education journey in the data field.
 
-## 📚 Table of Contents
 * [Projects](#projects)
 * [Education Journey](#education-journey)
 
@@ -19,18 +18,18 @@ Welcome to my data portfolio! Here, I document a summary of my projects and educ
 # <a id="education-journey"></a> Education Journey
 Education Journey Never Ends~
 | Learning / Certification | Completion Date | Area / Tools | Description |
-| --- | --- | --- | --- |
-| **Python for Data Analytics** | Nov 2026 | Python, Pandas, NumPy, Matplotlib, Seaborn, VS Code, Anaconda | Mastered Python fundamentals, data manipulation, exploratory data analysis (EDA), and statistical visualization using Pandas, NumPy, Matplotlib, and Seaborn. |
-| **Google Data Analytics** | Nov 2026 | Data Analysis, SQL, Python, Tableau, Spreadsheets, Data Cleaning, Visualization | Built end-to-end data analytics proficiency covering data cleaning, querying, statistical analysis, interactive dashboarding, and stakeholder reporting. |
-| **Intermediate SQL for Data Analytics** | Oct 2026 | SQL, PostgreSQL, DBeaver, Colab Notebook | Mastered complex SQL querying including window functions, multi-stage CTEs, percentiles, cohort retention, lifetime value (LTV), and database views. |
-| **Power BI for Data Analytics** | Sept 2026 | Power BI, Power Query, DAX, ETL, Data Modeling | Mastered end-to-end BI workflows including ETL data transformation in Power Query, star-schema data modeling, DAX measures, and interactive dashboards. |
-| **AWS 1: Intro to Cloud Computing** | Aug 2026 | AWS, Cloud Computing, Cloud Infrastructure | Acquired foundational knowledge of cloud architecture, core AWS services, security, and scalable cloud infrastructure solutions. |
-| **SQL for Data Analytics** | Aug 2026 | SQL, PostgreSQL | Mastered SQL querying for data analysis including filtering, aggregations, GROUP BY, HAVING, JOINs, and CTEs in PostgreSQL. |
+| :--- | :--- | :--- | :--- |
+| **Python for Data Analytics** | Nov 2026 | Python, Pandas, NumPy, Matplotlib, Seaborn, VS Code, Anaconda | Mastered `Python` fundamentals, `data manipulation`, `exploratory data analysis (EDA)`, and `statistical visualization` using `Pandas`, `NumPy`, `Matplotlib`, and `Seaborn`. |
+| **Google Data Analytics** | Nov 2026 | Data Analysis, SQL, Python, Tableau, Spreadsheets, Data Cleaning, Visualization | Built end-to-end `data analytics` proficiency covering `data cleaning`, `querying`, `statistical analysis`, `interactive dashboarding`, and `stakeholder reporting`. |
+| **Intermediate SQL for Data Analytics** | Oct 2026 | SQL, PostgreSQL, DBeaver, Google Colab | Mastered complex `SQL` querying including `window functions`, `multi-stage CTEs`, `percentiles`, `cohort retention`, `lifetime value (LTV)`, and `database views`. |
+| **Power BI for Data Analytics** | Sept 2026 | Power BI, Power Query, DAX, ETL, Data Modeling | Mastered end-to-end `BI` workflows including `ETL` data transformation in `Power Query`, `star-schema` `data modeling`, `DAX` measures, and `interactive dashboards`. |
+| **AWS 1: Intro to Cloud Computing** | Aug 2026 | AWS, Cloud Computing, Cloud Infrastructure | Acquired foundational knowledge of `cloud architecture`, core `AWS` services, `security`, and scalable `cloud infrastructure` solutions. |
+| **SQL for Data Analytics** | Aug 2026 | SQL, PostgreSQL | Mastered `SQL` querying for `data analysis` including `filtering`, `aggregations`, `GROUP BY`, `HAVING`, `JOINs`, and `CTEs` in `PostgreSQL`. |
 | **Data Scientist and AI Engineer at Microsoft - Virtual Work Experience** | Jul 2026 | | |
 | **Data Analyst at stc - Virtual Work Experience** | Jul 2026 | | |
-| **Excel for Data Analytics** | Jun 2026 | Excel, Power Query | Built practical Excel analytics proficiency covering data cleaning, advanced formulas, lookups, pivot tables, Power Query, and data visualization. |
-| **Cisco Data Analytics Essentials** | Jun 2026 | Excel, Power Query, Data Modeling, ETL | Acquired foundational data analytics skills covering ETL workflows, data modeling, and statistical analysis to generate actionable insights. |
-| **Misk Skills & Training** | Apr 2026 | Soft Skills, Professional Skills | Developed core workplace competencies in effective communication, work ethics, time management, and data-driven decision-making. |
+| **Excel for Data Analytics** | Jun 2026 | Excel, Power Query | Built practical `Excel` analytics proficiency covering `data cleaning`, `advanced formulas`, `lookups`, `pivot tables`, `Power Query`, and `data visualization`. |
+| **Cisco Data Analytics Essentials** | Jun 2026 | Excel, Power Query, Data Modeling, ETL | Acquired foundational `data analytics` skills covering `ETL` workflows, `data modeling`, and `statistical analysis` to generate `actionable insights`. |
+| **Misk Skills & Training** | Apr 2026 | Soft Skills, Professional Skills | Developed core workplace competencies in `effective communication`, `work ethics`, `time management`, and `data-driven decision-making`. |
 | **IBM AI Engineering** | Feb 2026 | | |
 | **IBM Deep Learning** | Dec 2025 | PyTorch, Keras, TensorFlow | |
-| **English Language Course** | Apr 2024 | English | Completed an intensive 6-month English program (148 hours, 97% Excellent grade) for academic and professional communication. |
+| **English Language Course** | Apr 2024 | English | Completed an intensive 6-month `English` program (148 hours, 97% Excellent grade) for academic and professional communication. |
