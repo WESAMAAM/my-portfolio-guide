@@ -19,12 +19,12 @@ Welcome to my data portfolio! Here, I document a summary of my projects and educ
 Education Journey Never Ends~
 | Learning / Certification | Completion Date | Area / Tools | Description |
 | --- | --- | --- | --- |
-| **Python for Data Analytics** | Nov 2026 | Python, Pandas, NumPy, Matplotlib, Seaborn, VS Code, Anaconda | Mastered `Python` fundamentals, `data manipulation`, `exploratory data analysis (EDA)`, and `statistical visualization` using `Pandas`, `NumPy`, `Matplotlib`, and `Seaborn`. |
+| **[Python for Data Analytics](https://www.lukebarousse.com/python)** | Nov 2026 | Python, Pandas, NumPy, Matplotlib, Seaborn, VS Code, Anaconda | Mastered `Python` fundamentals, `data manipulation`, `exploratory data analysis (EDA)`, and `statistical visualization` using `Pandas`, `NumPy`, `Matplotlib`, and `Seaborn`. |
 | **Google Data Analytics** | Nov 2026 | Data Analysis, SQL, Python, Tableau, Spreadsheets, Data Cleaning, Visualization | Built end-to-end `data analytics` proficiency covering `data cleaning`, `querying`, `statistical analysis`, `interactive dashboarding`, and `stakeholder reporting`. |
-| **Intermediate SQL for Data Analytics** | Oct 2026 | SQL, PostgreSQL, DBeaver, Google Colab | Mastered complex `SQL` querying including `window functions`, `multi-stage CTEs`, `percentiles`, `cohort retention`, `lifetime value (LTV)`, and `database views`. |
-| **Power BI for Data Analytics** | Sept 2026 | Power BI, Power Query, DAX, ETL, Data Modeling | Mastered end-to-end `BI` workflows including `ETL` data transformation in `Power Query`, `star-schema` `data modeling`, `DAX` measures, and `interactive dashboards`. |
+| **[Intermediate SQL for Data Analytics](https://www.lukebarousse.com/int-sql)** | Oct 2026 | SQL, PostgreSQL, DBeaver, Google Colab | Mastered complex `SQL` querying including `window functions`, `multi-stage CTEs`, `percentiles`, `cohort retention`, `lifetime value (LTV)`, and `database views`. |
+| **[Power BI for Data Analytics](https://www.lukebarousse.com/powerbi)** | Sept 2026 | Power BI, Power Query, DAX, ETL, Data Modeling | Mastered end-to-end `BI` workflows including `ETL` data transformation in `Power Query`, `star-schema` `data modeling`, `DAX` measures, and `interactive dashboards`. |
 | **Intro to Cloud Computing** | Aug 2026 | AWS, Cloud Computing, Cloud Infrastructure | Acquired foundational knowledge of `cloud architecture`, core `AWS` services, `security`, and scalable `cloud infrastructure` solutions. |
-| **SQL for Data Analytics** | Aug 2026 | SQL, PostgreSQL | Mastered `SQL` querying for `data analysis` including `filtering`, `aggregations`, `GROUP BY`, `HAVING`, `JOINs`, and `CTEs` in `PostgreSQL`. |
+| **[SQL for Data Analytics](https://www.lukebarousse.com/sql)** | Aug 2026 | SQL, PostgreSQL | Mastered `SQL` querying for `data analysis` including `filtering`, `aggregations`, `GROUP BY`, `HAVING`, `JOINs`, and `CTEs` in `PostgreSQL`. |
 | **Microsoft Data Scientist and AI Engineer [VWE]** | Jul 2026 | | |
 | **STC Data Analyst [VWE]** | Jul 2026 | | |
 | **Excel for Data Analytics** | Jun 2026 | Excel, Power Query | Built practical `Excel` analytics proficiency covering `data cleaning`, `advanced formulas`, `lookups`, `pivot tables`, `Power Query`, and `data visualization`. |
