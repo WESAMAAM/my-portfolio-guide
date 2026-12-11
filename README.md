@@ -23,7 +23,7 @@ Education Journey Never Ends~
 | **Google Data Analytics** | Nov 2026 | Data Analysis, SQL, Python, Tableau, Spreadsheets, Data Cleaning, Visualization | Built end-to-end `data analytics` proficiency covering `data cleaning`, `querying`, `statistical analysis`, `interactive dashboarding`, and `stakeholder reporting`. |
 | **Intermediate SQL for Data Analytics** | Oct 2026 | SQL, PostgreSQL, DBeaver, Google Colab | Mastered complex `SQL` querying including `window functions`, `multi-stage CTEs`, `percentiles`, `cohort retention`, `lifetime value (LTV)`, and `database views`. |
 | **Power BI for Data Analytics** | Sept 2026 | Power BI, Power Query, DAX, ETL, Data Modeling | Mastered end-to-end `BI` workflows including `ETL` data transformation in `Power Query`, `star-schema` `data modeling`, `DAX` measures, and `interactive dashboards`. |
-| **AWS 1: Intro to Cloud Computing** | Aug 2026 | AWS, Cloud Computing, Cloud Infrastructure | Acquired foundational knowledge of `cloud architecture`, core `AWS` services, `security`, and scalable `cloud infrastructure` solutions. |
+| **Intro to Cloud Computing** | Aug 2026 | AWS, Cloud Computing, Cloud Infrastructure | Acquired foundational knowledge of `cloud architecture`, core `AWS` services, `security`, and scalable `cloud infrastructure` solutions. |
 | **SQL for Data Analytics** | Aug 2026 | SQL, PostgreSQL | Mastered `SQL` querying for `data analysis` including `filtering`, `aggregations`, `GROUP BY`, `HAVING`, `JOINs`, and `CTEs` in `PostgreSQL`. |
 | **Data Scientist and AI Engineer at Microsoft - Virtual Work Experience** | Jul 2026 | | |
 | **Data Analyst at stc - Virtual Work Experience** | Jul 2026 | | |
