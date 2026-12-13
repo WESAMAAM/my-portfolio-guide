@@ -16,20 +16,20 @@ Welcome to my data portfolio! Here, I document a summary of my projects and educ
 ***
 
 # <a id="education-journey"></a> Education Journey
-Education Journey Never Ends~
-🎓 = Certification
+Education Journey Never Ends~<br>
+🟩 = Certification
 | Learning / Certification | Completion Date | Area / Tools | Description |
 | --- | --- | --- | --- |
 | **[Python for Data Analytics](https://www.lukebarousse.com/python)** | Nov 2026 | Python, Pandas, NumPy, Matplotlib, Seaborn, VS Code, Anaconda | Mastered `Python` fundamentals, `data manipulation`, `exploratory data analysis (EDA)`, and `statistical visualization` using `Pandas`, `NumPy`, `Matplotlib`, and `Seaborn`. |
-| **[🎓 Google Data Analytics](https://coursera.org/share/82253082da3a0386cb06bdb874bc9f03)** | Nov 2026 | Data Analysis, SQL, Python, Tableau, Spreadsheets, Data Cleaning, Visualization | Built end-to-end `data analytics` proficiency covering `data cleaning`, `querying`, `statistical analysis`, `interactive dashboarding`, and `stakeholder reporting`. |
+| **[🟩 Google Data Analytics](https://coursera.org/share/82253082da3a0386cb06bdb874bc9f03)** | Nov 2026 | Data Analysis, SQL, Python, Tableau, Spreadsheets, Data Cleaning, Visualization | Built end-to-end `data analytics` proficiency covering `data cleaning`, `querying`, `statistical analysis`, `interactive dashboarding`, and `stakeholder reporting`. |
 | **[Intermediate SQL for Data Analytics](https://www.lukebarousse.com/int-sql)** | Oct 2026 | SQL, PostgreSQL, DBeaver, Google Colab | Mastered complex `SQL` querying including `window functions`, `multi-stage CTEs`, `percentiles`, `cohort retention`, `lifetime value (LTV)`, and `database views`. |
 | **[Power BI for Data Analytics](https://www.lukebarousse.com/powerbi)** | Sept 2026 | Power BI, Power Query, DAX, ETL, Data Modeling | Mastered `BI` fundamentals including `ETL` data transformation in `Power Query`, `star-schema` `data modeling`, `DAX` measures, and `interactive dashboards`. |
-| **[🎓 Intro to Cloud Computing](https://api.manara.tech/api/v1/certificate/asset/1786297573-F30F873E4E0A54B9)** | Aug 2026 | AWS, Cloud Computing, Cloud Infrastructure | Acquired foundational knowledge of `cloud architecture`, core `AWS` services, `security`, and scalable `cloud infrastructure` solutions. |
+| **[🟩 Intro to Cloud Computing](https://api.manara.tech/api/v1/certificate/asset/1786297573-F30F873E4E0A54B9)** | Aug 2026 | AWS, Cloud Computing, Cloud Infrastructure | Acquired foundational knowledge of `cloud architecture`, core `AWS` services, `security`, and scalable `cloud infrastructure` solutions. |
 | **[SQL for Data Analytics](https://www.lukebarousse.com/sql)** | Aug 2026 | SQL, PostgreSQL | Mastered `SQL` querying fundamentals for `data analysis` including `filtering`, `aggregations`, `GROUP BY`, `HAVING`, `JOINs`, and `CTEs` in `PostgreSQL`. |
 | **Microsoft Data Scientist and AI Engineer [VWE]** | Jul 2026 | | |
 | **STC Data Analyst [VWE]** | Jul 2026 | | |
 | **[Excel for Data Analytics](https://www.lukebarousse.com/excel)** | Jun 2026 | Excel, Power Query | Built practical `Excel` analytics proficiency covering `data cleaning`, `advanced formulas`, `lookups`, `pivot tables`, `Power Query`, and `data visualization`. |
-| **[🎓 Cisco Data Analytics Essentials](https://www.netacad.com/certificates/?issuanceId=2bf20dc3-0a92-47a7-9943-55bf5d173c75)** | Jun 2026 | Excel, Power Query, Data Modeling, ETL | Acquired foundational `data analytics` skills covering `ETL` workflows, `data modeling`, and `statistical analysis` to generate `actionable insights`. |
+| **[🟩 Cisco Data Analytics Essentials](https://www.netacad.com/certificates/?issuanceId=2bf20dc3-0a92-47a7-9943-55bf5d173c75)** | Jun 2026 | Excel, Power Query, Data Modeling, ETL | Acquired foundational `data analytics` skills covering `ETL` workflows, `data modeling`, and `statistical analysis` to generate `actionable insights`. |
 | **Misk Skills & Training** | Apr 2026 | Soft Skills, Professional Skills | Developed core workplace competencies in `effective communication`, `work ethics`, `time management`, and `data-driven decision-making`. |
 | **IBM AI Engineering** | Feb 2026 | | |
 | **IBM Deep Learning** | Dec 2025 | PyTorch, Keras, TensorFlow | |
