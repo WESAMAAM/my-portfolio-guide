@@ -11,7 +11,7 @@ Welcome to my data portfolio! Here, I document a summary of my projects and educ
 | Project Link | Completion Date | Area / Tools | Project Description |
 | --- | --- | --- | --- |
 | **[💪 Bellabeat User Behavior & Smart Wearable Analytics](https://github.com/WESAMAAM/bellabeat-user-behavior-and-smart-wearable-analytics/tree/main)** | Dec 2026 | Business Analytics, Python, NumPy, Pandas, Matplotlib, Seaborn, BigQuery, Google Colab, Looker Studio(Data Studio) | Data Analysis: Analyzed 9 Fitbit datasets (33 users) in Python (Pandas, Matplotlib, Seaborn) and Looker Studio to uncover activity, sleep, and tracking trends, delivering actionable marketing insights for Bellabeat. |
-| **[🏙 Nashville Real Estate: From Raw Data to Executive Insights](https://github.com/WESAMAAM/Nashville-Real-Estate-From-Raw-Data-to-Executive-Insights)** | Oct 2026 | Real Estate Market Analysis, SQL, PostgreSQL, DBeaver, Tableau, Excel, Google Slides | Data Analysis: Analyzed 56,000+ Nashville housing records (2013-2016) using PostgreSQL 18, DBeaver SQL, Excel, and Tableau Desktop (with selective Python visualization), identifying profit drivers, 16 VIP buyers, and executive KPIs. |
+| **[🏙 Nashville Real Estate: From Raw Data to Executive Insights](https://github.com/WESAMAAM/Nashville-Real-Estate-From-Raw-Data-to-Executive-Insights)** | Oct 2026 | Real Estate Market Analysis, SQL, PostgreSQL, DBeaver, Tableau, Excel, Google Slides | Data Analysis: Turned `56K+` Nashville sales records into a `74.89%` profitable-deals market playbook, uncovering `$487.5M` `2016` Single Family net revenue and `16` VIP buyers via `SQL` and `Tableau`. |
 
 ***
 
