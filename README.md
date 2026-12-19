@@ -11,7 +11,7 @@ Welcome to my data portfolio! Here, I document a summary of my projects and educ
 | Project Link | Completion Date | Area / Tools | Project Description |
 | --- | --- | --- | --- |
 | **[💪 Bellabeat User Behavior & Smart Wearable Analytics](https://github.com/WESAMAAM/bellabeat-user-behavior-and-smart-wearable-analytics/tree/main)** | Dec 2026 | Business Analytics, Python, NumPy, Pandas, Matplotlib, Seaborn, BigQuery, Google Colab, Looker Studio(Data Studio) | Data Analysis: Explored `9` public `FitBit` datasets (`2016`, `33` users) organized in `Google BigQuery` using `Python` (`Pandas`, `NumPy`, `Matplotlib`, `Seaborn`) in `Google Colab` to identify activity, sleep, and manual weight-logging patterns, paired with a `Looker Studio` dashboard and directional marketing recommendations for `Bellabeat`. |
-| **[🏙 Nashville Real Estate: From Raw Data to Executive Insights](https://github.com/WESAMAAM/Nashville-Real-Estate-From-Raw-Data-to-Executive-Insights)** | Oct 2026 | Real Estate Market Analysis, SQL, PostgreSQL, DBeaver, Tableau, Excel, Google Slides | Data Analysis:  |
+| **[🏙 Nashville Real Estate: From Raw Data to Executive Insights](https://github.com/WESAMAAM/Nashville-Real-Estate-From-Raw-Data-to-Executive-Insights)** | Oct 2026 | Real Estate Market Analysis, SQL, PostgreSQL, DBeaver, Tableau, Excel, Google Slides | Data Analysis: Built an end-to-end `SQL` and `BI` project analyzing `56K+` housing records through `data cleaning`, `database normalization`, `EDA`, and an interactive `Tableau` dashboard. |
 
 ***
 
