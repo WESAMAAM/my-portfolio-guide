@@ -1,12 +1,19 @@
 # 🗺 Wesam's Portfolio
 Welcome to my data portfolio! Here, I document a summary of my projects and education journey in the data field.
 
-* [Projects](#projects)
+* [Mega-Projects](#mega-projects)
+* [Mini-Projects](#mini-projects)
 * [Education Journey](#education-journey)
 
 ***
 
-# <a id="projects"></a>Projects
+# <a id="mega-projects"></a>Mega-Projects
+| Project Link | Completion Date | Area / Tools | Project Description |
+| --- | --- | --- | --- |
+|  |  |  |  |
+***
+
+# <a id="mini-projects"></a>Mini-Projects
 
 | Project Link | Completion Date | Area / Tools | Project Description |
 | --- | --- | --- | --- |
