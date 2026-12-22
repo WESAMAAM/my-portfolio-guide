@@ -10,7 +10,7 @@ Welcome to my data portfolio! Here, I document a summary of my projects and educ
 # <a id="mega-projects"></a>Mega-Projects
 | Project Link | Completion Date | Area / Tools | Project Description |
 | --- | --- | --- | --- |
-|  |  |  |  |
+| not yet!<br> but soon god willing|  |  |  |
 ***
 
 # <a id="mini-projects"></a>Mini-Projects
