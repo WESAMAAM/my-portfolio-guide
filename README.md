@@ -27,6 +27,7 @@ Education Journey Never Ends~<br>
 🟩 = Certification
 | Learning / Certification | Completion Date | Area / Tools | Description |
 | --- | --- | --- | --- |
+| **Intermediate Python** |  |  | Learned the Intermediate theoretical concepts of `Python` like: `logging`, `JSON`, `random` numbers, `decorators`, `multithreading` vs. `multiprocessing`, `shallow` vs. `deep copy`, and `context managers`. |
 | **[SQL for Data Engineering](https://www.lukebarousse.com/sql-de)** | Dec 2026 | SQL, DuckDB, MotherDuck, VS Code, Git(Bash), Google Cloud Storage | Built on prior analytics experience by adding `data engineering` skills for a complete `SQL` background across `DDL`, `DML`, `DQL`, `data pipelines`, `dimensional modeling`, `data warehouse`, `ETL`, `data marts`, and `Git(Bash)`. |
 | **[Python for Data Analytics](https://www.lukebarousse.com/python)** | Nov 2026 | Python, Pandas, NumPy, Matplotlib, Seaborn, VS Code, Anaconda | Mastered `Python` fundamentals, `data manipulation`, `exploratory data analysis (EDA)`, and `statistical visualization` using `Pandas`, `NumPy`, `Matplotlib`, and `Seaborn`. |
 | **[🟩 Google Data Analytics](https://coursera.org/share/82253082da3a0386cb06bdb874bc9f03)** | Nov 2026 | Data Analysis, SQL, Python, Tableau, Spreadsheets, Data Cleaning, Visualization | Built end-to-end `data analytics` proficiency covering `data cleaning`, `querying`, `statistical analysis`, `interactive dashboarding`, and `stakeholder reporting`. |
